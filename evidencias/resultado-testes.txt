@@ -1,0 +1,11 @@
+[PASSOU] T01 - Pagamento PIX
+[PASSOU] T02 - Credito uma parcela
+[PASSOU] T03 - Credito parcelado
+[PASSOU] T04 - Pedido VIP
+[PASSOU] T05 - Pedido sem desconto
+[PASSOU] T06 - Vetor vazio
+[PASSOU] T07 - Preco negativo
+[PASSOU] T08 - Vetor nulo
+[PASSOU] T09 - Pagamento invalido
+[PASSOU] T10 - Parcelas invalidas
+[PASSOU] T11 - Estado reiniciado
