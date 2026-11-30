@@ -2,6 +2,7 @@
 
 **Aluna:** Isabelly Emilye Hoffmann Furquim  
 **RA:** 252288  
+**Instituição:** Facens  
 **Cenário:** 3 — Processamento de Pedidos  
 **Linguagem:** Java
 
@@ -64,7 +65,7 @@ java -cp testes TestesProcessadorPedidos
 
 A execução apresentou 11 casos de teste aprovados, sem falhas.
 
-O resultado da execução foi registrado na pasta `evidencias`.
+O resultado da execução foi registrado na pasta `evidencias`, no arquivo `resultado-testes.txt`.
 
 ## 4. Análise estática
 
@@ -139,15 +140,15 @@ Para simplificar a modelagem, as possíveis exceções `RuntimeException` origin
 
 **Cálculo da complexidade ciclomática:**
 
-- Nós (N): 15
-- Arestas (E): 19
+- Nós (N): 18
+- Arestas (E): 22
 - Componentes conectados (P): 1
 
 Fórmula:
 
 V(G) = E - N + 2P
 
-V(G) = 19 - 15 + 2
+V(G) = 22 - 18 + 2
 
 **V(G) = 6**
 
@@ -159,7 +160,7 @@ Os caminhos básicos representam trajetórias independentes no fluxo de controle
 
 ### 6.1 Método calcularAcrescimo()
 
-Considerando as decisões do método, foram identificados quatro caminhos:
+Foram identificados quatro caminhos independentes:
 
 | Caminho | Condição | Comportamento |
 |---|---|---|
@@ -170,7 +171,7 @@ Considerando as decisões do método, foram identificados quatro caminhos:
 
 ### 6.2 Método processar()
 
-Considerando as decisões do método, foram identificados seis caminhos independentes:
+Foram identificados seis caminhos independentes:
 
 | Caminho | Condição | Comportamento |
 |---|---|---|
@@ -215,7 +216,7 @@ A versão revisada contemplou as seguintes melhorias:
 - Validação da quantidade de parcelas.
 - Reinicialização dos atributos antes de cada processamento.
 - Remoção do bloco `catch` que ignorava exceções.
-- Melhor organização e documentação do código.
+- Melhor organização e documentação dos métodos com JavaDoc.
 - Manutenção da interação entre `processar()` e `calcularAcrescimo()`.
 
 As validações passaram a impedir que entradas inválidas sejam processadas silenciosamente.
@@ -240,7 +241,7 @@ A complexidade ciclomática da versão revisada não foi incluída nesta anális
 | Preços negativos | Ignorados silenciosamente | Rejeitados |
 | Pagamento inválido | Retorna acréscimo zero | Lança exceção |
 | Parcelas inválidas | Não são validadas | São rejeitadas |
-| Documentação | Ausente | JavaDoc adicionado |
+| Documentação | Ausente | JavaDoc adicionado aos métodos |
 
 ## 11. Conclusão
 
